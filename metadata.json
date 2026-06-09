@@ -1,0 +1,6 @@
+{
+  "name": "Gerenciador de Maquiagem - ML & Shopee",
+  "description": "Painel completo de estoque, margem de lucro de R$10, histórico de vendas, taxa de retenção de clientes por coortes e sugestões de promoções geradas por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
